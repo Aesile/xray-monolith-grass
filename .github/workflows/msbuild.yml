@@ -407,13 +407,13 @@ jobs:
         # mv ${{env.DX8AVX}}_exe/*.exe release/bin
 
         mv ${{env.DX11}}_mt_exe/*.exe release_mt/bin
-        mv ${{env.DX10}}_mt_exe/*.exe release_mt/bin
-        mv ${{env.DX9}}_mt_exe/*.exe release_mt/bin
-        mv ${{env.DX8}}_mt_exe/*.exe release_mt/bin
+        # mv ${{env.DX10}}_mt_exe/*.exe release_mt/bin
+        # mv ${{env.DX9}}_mt_exe/*.exe release_mt/bin
+        # mv ${{env.DX8}}_mt_exe/*.exe release_mt/bin
         mv ${{env.DX11AVX}}_mt_exe/*.exe release_mt/bin
-        mv ${{env.DX10AVX}}_mt_exe/*.exe release_mt/bin
-        mv ${{env.DX9AVX}}_mt_exe/*.exe release_mt/bin
-        mv ${{env.DX8AVX}}_mt_exe/*.exe release_mt/bin
+        # mv ${{env.DX10AVX}}_mt_exe/*.exe release_mt/bin
+        # mv ${{env.DX9AVX}}_mt_exe/*.exe release_mt/bin
+        # mv ${{env.DX8AVX}}_mt_exe/*.exe release_mt/bin
         unzip ${{env.DX11}}_mt_pdb/*.zip -d release_mt/bin
         unzip ${{env.DX11AVX}}_mt_pdb/*.zip -d release_mt/bin
 
@@ -442,13 +442,13 @@ jobs:
         # mv ${{env.DX8AVX}}_pdb/*.zip pdb
 
         mv ${{env.DX11}}_mt_pdb/*.zip pdb
-        mv ${{env.DX10}}_mt_pdb/*.zip pdb
-        mv ${{env.DX9}}_mt_pdb/*.zip pdb
-        mv ${{env.DX8}}_mt_pdb/*.zip pdb
+        # mv ${{env.DX10}}_mt_pdb/*.zip pdb
+        # mv ${{env.DX9}}_mt_pdb/*.zip pdb
+        # mv ${{env.DX8}}_mt_pdb/*.zip pdb
         mv ${{env.DX11AVX}}_mt_pdb/*.zip pdb
-        mv ${{env.DX10AVX}}_mt_pdb/*.zip pdb
-        mv ${{env.DX9AVX}}_mt_pdb/*.zip pdb
-        mv ${{env.DX8AVX}}_mt_pdb/*.zip pdb
+        # mv ${{env.DX10AVX}}_mt_pdb/*.zip pdb
+        # mv ${{env.DX9AVX}}_mt_pdb/*.zip pdb
+        # mv ${{env.DX8AVX}}_mt_pdb/*.zip pdb
 
     - name: Publish
       uses: softprops/action-gh-release@v2.3.2
