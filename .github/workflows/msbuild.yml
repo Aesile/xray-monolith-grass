@@ -394,17 +394,17 @@ jobs:
         mkdir release_mt/db
         mkdir release_mt/db/mods
 
-        cp ${{env.PACK_GAMEDATA_NAME}}/*.db0 release/db/mods
-        mv ${{env.PACK_GAMEDATA_NAME}}/*.db0 release_mt/db/mods
+        # cp ${{env.PACK_GAMEDATA_NAME}}/*.db0 release/db/mods
+        # mv ${{env.PACK_GAMEDATA_NAME}}/*.db0 release_mt/db/mods
 
-        mv ${{env.DX11}}_exe/*.exe release/bin
-        mv ${{env.DX10}}_exe/*.exe release/bin
-        mv ${{env.DX9}}_exe/*.exe release/bin
-        mv ${{env.DX8}}_exe/*.exe release/bin
-        mv ${{env.DX11AVX}}_exe/*.exe release/bin
-        mv ${{env.DX10AVX}}_exe/*.exe release/bin
-        mv ${{env.DX9AVX}}_exe/*.exe release/bin
-        mv ${{env.DX8AVX}}_exe/*.exe release/bin
+        # mv ${{env.DX11}}_exe/*.exe release/bin
+        # mv ${{env.DX10}}_exe/*.exe release/bin
+        # mv ${{env.DX9}}_exe/*.exe release/bin
+        # mv ${{env.DX8}}_exe/*.exe release/bin
+        # mv ${{env.DX11AVX}}_exe/*.exe release/bin
+        # mv ${{env.DX10AVX}}_exe/*.exe release/bin
+        # mv ${{env.DX9AVX}}_exe/*.exe release/bin
+        # mv ${{env.DX8AVX}}_exe/*.exe release/bin
 
         mv ${{env.DX11}}_mt_exe/*.exe release_mt/bin
         mv ${{env.DX10}}_mt_exe/*.exe release_mt/bin
@@ -417,10 +417,10 @@ jobs:
         unzip ${{env.DX11}}_mt_pdb/*.zip -d release_mt/bin
         unzip ${{env.DX11AVX}}_mt_pdb/*.zip -d release_mt/bin
 
-        cd release
-        zip -r 'STALKER-Anomaly-modded-exes_${{steps.datetime.outputs.today}}.zip' ./*
-        mv 'STALKER-Anomaly-modded-exes_${{steps.datetime.outputs.today}}.zip' ../
-        cd ..
+        # cd release
+        # zip -r 'STALKER-Anomaly-modded-exes_${{steps.datetime.outputs.today}}.zip' ./*
+        # mv 'STALKER-Anomaly-modded-exes_${{steps.datetime.outputs.today}}.zip' ../
+        # cd ..
 
         cd release_mt
         zip -r 'STALKER-Anomaly-modded-exes-MT-TEST_${{steps.datetime.outputs.today}}.zip' ./*
@@ -432,14 +432,14 @@ jobs:
     - name: Move PDBs to folder
       run: |
         mkdir pdb
-        mv ${{env.DX11}}_pdb/*.zip pdb
-        mv ${{env.DX10}}_pdb/*.zip pdb
-        mv ${{env.DX9}}_pdb/*.zip pdb
-        mv ${{env.DX8}}_pdb/*.zip pdb
-        mv ${{env.DX11AVX}}_pdb/*.zip pdb
-        mv ${{env.DX10AVX}}_pdb/*.zip pdb
-        mv ${{env.DX9AVX}}_pdb/*.zip pdb
-        mv ${{env.DX8AVX}}_pdb/*.zip pdb
+        # mv ${{env.DX11}}_pdb/*.zip pdb
+        # mv ${{env.DX10}}_pdb/*.zip pdb
+        # mv ${{env.DX9}}_pdb/*.zip pdb
+        # mv ${{env.DX8}}_pdb/*.zip pdb
+        # mv ${{env.DX11AVX}}_pdb/*.zip pdb
+        # mv ${{env.DX10AVX}}_pdb/*.zip pdb
+        # mv ${{env.DX9AVX}}_pdb/*.zip pdb
+        # mv ${{env.DX8AVX}}_pdb/*.zip pdb
 
         mv ${{env.DX11}}_mt_pdb/*.zip pdb
         mv ${{env.DX10}}_mt_pdb/*.zip pdb
