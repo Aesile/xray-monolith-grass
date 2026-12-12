@@ -170,7 +170,7 @@ jobs:
         
   build:
     needs: prepare
-    if: needs.prepare.outputs.base != '' && needs.prepare.outputs.base != 'dev-mt'
+    if: needs.prepare.outputs.base == '' && needs.prepare.outputs.base == 'dev-mt'
     name: build-job
     runs-on: windows-2025-vs2026
 
@@ -264,13 +264,13 @@ jobs:
 
   build_mt:
     needs: prepare
-    if: needs.prepare.outputs.base != '' && needs.prepare.outputs.base != 'dev'
+    if: needs.prepare.outputs.base != '' && needs.prepare.outputs.base == 'dev'
     name: build-mt-job
     runs-on: windows-2025-vs2026
 
     strategy:
       matrix:
-        buildconf: ["DX11", "DX10", "DX9", "DX8", "DX11-AVX", "DX10-AVX", "DX9-AVX", "DX8-AVX"]
+        buildconf: ["DX11", "DX11-AVX"]
 
     steps:
     - name: Configure Pagefile
