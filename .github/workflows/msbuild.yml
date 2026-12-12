@@ -357,8 +357,8 @@ jobs:
         retention-days: 1
 
   release:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/all-in-one-vs2022-wpo'
-    needs: [pack_gamedata, build, build_mt]
+    if: github.event_name == 'push'
+    needs: [build_mt]
     name: Release
     runs-on: ubuntu-latest
     permissions:
